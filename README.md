@@ -335,6 +335,3 @@ Make sure `todo.html`, `todo.css`, and `todo.js` are in the same folder. The HTM
 <script src="todo.js"></script>
 ```
 
-## License
-
-No license file is currently included in this project. Add a license before publishing or sharing the project publicly if you want others to know how they are allowed to use, modify, or distribute it.
